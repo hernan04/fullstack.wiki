@@ -10,5 +10,3 @@ El proyecto aprobado será para un potencial cliente al cual le crearán la App 
 Siempre teniendo como meta que sea innovador y diferenciador con respecto al mercado para su posterior comercialización.
 
 Notificar a todos los integrantes del equipo y subir este documento junto con el IEEE830 en la rama main creando una carpeta “Documentación” y así iniciar con el SPRINT 0.
-
-Saludos cordiales.
