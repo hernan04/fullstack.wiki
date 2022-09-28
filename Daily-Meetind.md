@@ -7,5 +7,5 @@
 * Definir cuáles serían las Historias de los Usuarios que consideramos para el proyecto.
 * Describir cuáles serían los requerimientos funcionales y no funcionales del proyecto.
 * Definir los sprints. Tanto en el documento como en GitHub.
-* Base de Datos: Ir pensando en la estructura y relación de cada tabla.
-* Inconvenientes: 2 bajas.
+* **Base de Datos:** Ir pensando en la estructura y relación de cada tabla.
+* **Inconvenientes:** 2 bajas.
