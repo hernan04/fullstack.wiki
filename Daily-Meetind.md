@@ -1,7 +1,7 @@
 # Resumen de videollamada 28/SEP/22
 
-* Nombre del proyecto: Christian pensó un par de nombres, están buenos, pero debemos ser varios pensando en lo mismo para tirar ideas, debatir y definir uno.
-* Documento IEEE830:
+* **Nombre del proyecto:** Christian pensó un par de nombres, están buenos, pero debemos ser varios pensando en lo mismo para tirar ideas, debatir y definir uno.
+* **Documento IEEE830:**
 * Definir roles y responsabilidades para cada integrante.
 * Planear bien cómo vamos a armar la página, su estructura y diseño; login; registro; etc.
 * Definir cuáles serían las Historias de los Usuarios que consideramos para el proyecto.
