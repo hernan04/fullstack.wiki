@@ -1,4 +1,4 @@
-# Resumen de videollamada 28/SEP/22
+### Resumen de videollamada 28/SEP/22
 
 * **Nombre del proyecto:** Christian pensó un par de nombres, están buenos, pero debemos ser varios pensando en lo mismo para tirar ideas, debatir y definir uno.
 * **Documento IEEE830:**
@@ -11,7 +11,7 @@
 * **Inconvenientes:** 2 bajas.
 
 
-# Resumen de videollamada 1/OCT/22
+### Resumen de videollamada 1/OCT/22
 
 * Nombre del proyecto: MASC (Mercado de Artes y Servicios Creativos.
 * Tabla de Personal Involucrado terminado.
