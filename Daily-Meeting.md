@@ -9,3 +9,13 @@
 * Definir los sprints. Tanto en el documento como en GitHub.
 * **Base de Datos:** Ir pensando en la estructura y relación de cada tabla.
 * **Inconvenientes:** 2 bajas.
+
+
+# Resumen de videollamada 1/OCT/22
+
+* Nombre del proyecto: MASC (Mercado de Artes y Servicios Creativos.
+* Tabla de Personal Involucrado terminado.
+* Mapa de Sitio encaminado.
+* RF y RNF encaminados.
+* Definir los Sprints.
+* Base de Datos: Todavía no resuelto.
