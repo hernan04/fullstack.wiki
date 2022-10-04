@@ -9,7 +9,7 @@ Pasos a seguir de acuerdo a las Fases del Ciclo de Vida de un Software:
 * Definir tareas dentro de las Historias de Usuario (GITHUB) ej dentro de las ISSUES  #TK01 importar repositorio.
 
 **TAREAS**
-* Registrar la Especificación de Requerimientos mediante la [documentación IEEE830](https://docs.google.com/document/d/1iEXh7x6SQDkE3eHRmyorb-XhyrTbhQ1DIRcx3zFQnuM/edit?usp=sharing) (subirlo en una carpeta de GitHub en la rama main).
+* Registrar la Especificación de Requerimientos mediante la documentación IEEE830 (subirlo en una carpeta de GitHub en la rama main).
 * Git/GitHub : Instalación y registración
 * Crear Project estilo Kanban con incorporación de Historias de Usuarios, tareas, e incidencias.
 * Idea de mapa del Sitio (sitemap o estructura del Sitio)
