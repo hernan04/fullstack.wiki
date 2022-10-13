@@ -1,1 +1,2 @@
-![Idea de Mapa de Sitio](https://user-images.githubusercontent.com/99340983/193485940-f96106de-deb7-4300-90f8-33d65d7029ef.jpeg)
+
+![Mapa de Sitio](https://user-images.githubusercontent.com/99340983/195615368-3a071fb9-0a21-4477-b943-052f2dae482b.jpeg)
