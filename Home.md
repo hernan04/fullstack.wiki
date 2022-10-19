@@ -1,4 +1,4 @@
-# Full Stack Wiki
+# Full Stack Wiki - Grupo 39
 
 
 En esta sección se encuentran distintas páginas categorizadas según los Sprints y sus respectivas ceremonias.
