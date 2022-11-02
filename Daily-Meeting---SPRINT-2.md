@@ -11,7 +11,7 @@
 * Se acuerda trabajar más colaborativamente y ayudarnos y apoyarnos entre todos en temas que se flaqueen.
 
 
-### Resumen de videollamada 19/OCT/22
+### Resumen de videollamada 1/NOV/22
 
 * Revisión de tareas asignadas entre los integrantes que se unieron.
 * Participación de una parte del equipo.
