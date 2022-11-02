@@ -15,6 +15,6 @@
 
 * Revisión de tareas asignadas entre los integrantes que se unieron.
 * Participación de una parte del equipo.
-* Puesta en común entre sobre el avance del Sprint y del acompañamiento entre nosotros para la resolución de las tareas.
+* Puesta en común sobre el avance del Sprint y del acompañamiento entre nosotros para la resolución de las tareas.
 * Se plantea reasignar algunas nuevas tareas para avanzar.
 * Se acuerda pedir participación, colaboración y compromiso a los compañeros que no están aportando ni resolviendo sus tareas desde el comienzo del Sprint.
