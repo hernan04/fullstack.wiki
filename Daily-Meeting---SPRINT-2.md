@@ -9,3 +9,12 @@
 * Charla sobre métodos de organización y de comunicación para un mejor desempeño del team.
 * Se plantea dividir tareas a corto plazo y así poder ir avanzando.
 * Se acuerda trabajar más colaborativamente y ayudarnos y apoyarnos entre todos en temas que se flaqueen.
+
+
+### Resumen de videollamada 19/OCT/22
+
+* Revisión de tareas asignadas entre los integrantes que se unieron.
+* Participación de una parte del equipo.
+* Puesta en común entre sobre el avance del Sprint y del acompañamiento entre nosotros para la resolución de las tareas.
+* Se plantea reasignar algunas nuevas tareas para avanzar.
+* Se acuerda pedir participación, colaboración y compromiso a los compañeros que no están aportando ni resolviendo sus tareas desde el comienzo del Sprint.
