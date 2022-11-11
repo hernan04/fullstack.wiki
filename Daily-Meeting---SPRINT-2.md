@@ -18,3 +18,14 @@
 * Puesta en común sobre el avance del Sprint y del acompañamiento entre nosotros para la resolución de las tareas.
 * Se plantea reasignar algunas nuevas tareas para avanzar.
 * Se acuerda pedir participación, colaboración y compromiso a los compañeros que no están aportando ni resolviendo sus tareas desde el comienzo del Sprint.
+
+
+### Resumen de videollamada 8/NOV/22
+
+* Repaso por las tareas asignadas entre los integrantes.
+* Charla sobre cómo organizarnos ya que 2 integrantes más abandonaron el grupo.
+* Participación del total del equipo (los 5 integrantes que hemos quedado en el grupo).
+* Puesta en común sobre el avance de las tareas de cada uno.
+* Se reasignan algunas nuevas tareas para poder seguir avanzando.
+* Se plantean plazos cortos para poder ir cerrando algunas tareas antes del jueves 10.
+
