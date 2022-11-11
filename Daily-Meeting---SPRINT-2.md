@@ -29,3 +29,10 @@
 * Se reasignan algunas nuevas tareas para poder seguir avanzando.
 * Se plantean plazos cortos para poder ir cerrando algunas tareas antes del jueves 10.
 
+
+### Resumen de videollamada 10/NOV/22
+
+* Repaso por las tareas que quedan por realizar.
+* División de las mismas para ir cerrando el Sprint lo antes posible.
+* Puesta en común sobre la realización del video demo del producto.
+* Se acuerda seguir trabajando colaborativamente en estos últimos días para poder cerrar el Sprint.
