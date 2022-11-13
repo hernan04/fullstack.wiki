@@ -3,7 +3,7 @@
 **Planning Meeting**
 
 * Revisión de tareas del Sprint 2.
-* Asignación de Scrum Master.
+* Asignación de Scrum Master a Stefanía Jara.
 * Puesta en común entre todos los integrantes sobre cómo se llevará a cabo este Sprint.
 * Se asume compromiso y responsabilidad de cada uno para desarrollar las tareas planteadas.
 * Charla sobre métodos de organización y de comunicación para un mejor desempeño del team.
