@@ -44,5 +44,5 @@ Saludos Profe Mainero Alejandro
 
 ### REQUISITOS QUE SE COMPLETARON:
 
-* Logra agregar Bootstrap: Se agregó Bootstrap al código
+* Logra agregar Bootstrap: Se agregó más Bootstrap al código
 * Logra implementar MVC: Se modificó MVC
