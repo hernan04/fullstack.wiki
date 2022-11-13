@@ -1,3 +1,12 @@
+###  Respecto a Ramas del Repositorio
+
+* En rama **MAIN** se presentarán las 3 carpetas solicitadas _(FrontEnd-BackEnd-Documentación)_ por el equipo docente para la correcta valoración del Proyecto Integrador Full Stack.
+
+* En rama **DESARROLLADORES** queda constancia de todo lo que se ha trabajado en este segundo cuatrimeste del año 2022. Tanto lo trabajado para el _Sprint 0_, _Sprint 1_ y _Sprint 2_.
+
+* En la sección **WIKI** se han dejado plasmadas las _CEREMONIAS DE SCRUM_, _AVISOS IMPORTANTES_ y _ALGUNAS DOCUMENTACIONES_.
+
+
 ###  Respecto a Integrantes
 
 * Tanto la compañera **_Mónica Jara_** como el compañero **_Matías Massuh_**, avisaron el día miércoles 2/11 que no van a continuar por diferentes motivos personales.
