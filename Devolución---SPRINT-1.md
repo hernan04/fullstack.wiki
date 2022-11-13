@@ -6,7 +6,7 @@ En relación al Frontend:
 
 Logra crear una estructura de carpetas de la web de manera prolija/ordenada y respetando reglas de nomenclatura en nombres de archivos y carpetas: **LOGRADO**
 
-Logra crear la estructura semántica en todas las páginas web de la aplicación web (etiquetas semánticas) <Body>, <nav>, <header>, <section>, <footer>, </body> ) : **LOGRADO**
+Logra crear la estructura semántica en todas las páginas web de la aplicación web (etiquetas semánticas) < Body>, < nav>, < header>, < section>, < footer>, < /body> ) : **LOGRADO**
 
 Logra la navegación funcional de la web: ir y venir link: **LOGRADO**
 
@@ -40,3 +40,9 @@ NO LOGRADO (Presentado pero erróneo)
 NO EVIDENCIA (No hay registro)
 
 Saludos Profe Mainero Alejandro
+
+
+### REQUISITOS QUE SE COMPLETARON:
+
+* Logra agregar Bootstrap: Se agregó Bootstrap al código
+* Logra implementar MVC: Se modificó MVC
