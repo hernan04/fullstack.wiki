@@ -7,4 +7,4 @@ A su vez, se podrán encontrar páginas específicas de algunas actividades y de
 
 ### Link del proyecto: https://hernan04.github.io/fullstack/FrontEnd/
 
-### Link de WordPress: https://ochobit.com.ar/
+### Link de Sitio Institucional (WordPress): https://ochobit.com.ar/
