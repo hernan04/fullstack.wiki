@@ -7,6 +7,12 @@
 * En la sección **WIKI** se han dejado plasmadas las _CEREMONIAS DE SCRUM_, _AVISOS IMPORTANTES_ y _ALGUNAS DOCUMENTACIONES_.
 
 
+###  Respecto a Cambios en Códigos Presentados
+
+* Los cambios que se hicieron, son porque GitHub Pages no estaba leyendo correctamente la ruta de las imágenes.
+* Por lo que tuve que eliminar la barra (/) del principio de la URL que me linkeaba a las imágenes (/imágenes/fullstack...) para dejarla con el enrutamiento que GitHub Pages me leería como correcto (/imágenes/fullstack...)
+
+
 ###  Respecto a Integrantes
 
 * Tanto la compañera **_Mónica Jara_** como el compañero **_Matías Massuh_**, avisaron el día miércoles 2/11 que no van a continuar por diferentes motivos personales.
@@ -18,9 +24,3 @@
 * Nadia Zoff
 * Maximiliano Cantarino
 * Stefanía Jara
-
-
-###  Respecto a Cambios en Códigos Presentados
-
-* Los cambios que se hicieron, son porque GitHub Pages no estaba leyendo correctamente la ruta de las imágenes.
-* Por lo que tuve que eliminar la barra (/) del principio de la URL que me linkeaba a las imágenes (/imágenes/fullstack...) para dejarla con el enrutamiento que GitHub Pages me leería como correcto (/imágenes/fullstack...)
