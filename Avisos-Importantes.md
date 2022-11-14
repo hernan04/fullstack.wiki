@@ -18,3 +18,9 @@
 * Nadia Zoff
 * Maximiliano Cantarino
 * Stefanía Jara
+
+
+###  Respecto a Cambios en Códigos Presentados
+
+* Los cambios que se hicieron, son porque GitHub Pages no estaba leyendo correctamente la ruta de las imágenes.
+* Por lo que tuve que eliminar la barra (/) del principio de la URL que me linkeaba a las imágenes (/imágenes/fullstack...) para dejarla con el enrutamiento que GitHub Pages me leería como correcto (/imágenes/fullstack...)
